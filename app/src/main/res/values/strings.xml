@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">MeDoingIt</string>
+    <string name="title1">Consult only with a</string>
+    <string name="title2">Doctor you trust</string>
+    <string name="subtitle">We can help you find available\ndoctor appointment near you</string>
+</resources>
